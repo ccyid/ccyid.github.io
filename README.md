@@ -48,6 +48,7 @@ Evolutionary Computation and Artificial Intelligence; Formal Ontology and Knowle
  “De Rêve” for Violin and Piano (2003)
 
 ### Choral Works
+- “Theory of Materialization” for Soprano, Baritone, Cello, Piano and Mixed Choir (2025)
 - “Formosa Mysteria” for Baritone, Cello and Mixed Choir (2023)
 - “Circle of Presence” for Cello, Mixed Choir and Piano (2022)
 - “Reges eos” for Mixed Choir (2012)
