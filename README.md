@@ -45,7 +45,7 @@ Evolutionary Computation and Artificial Intelligence; Formal Ontology and Knowle
 - “Heavenly Tunes” for Piano(2010)
 - “Symposium” for Violin and Piano (2010)
 - “Auschwitz” for Violin and Piano (2004)
- “De Rêve” for Violin and Piano (2003)
+- “De Rêve” for Violin and Piano (2003)
 
 ### Choral Works
 - “Theory of Materialization” for Soprano, Baritone, Cello, Piano and Mixed Choir (2025)
