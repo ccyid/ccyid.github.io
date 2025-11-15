@@ -8,9 +8,9 @@ Evolutionary Computation and Artificial Intelligence; Formal Ontology and Knowle
 
 ## Academic Publications
 
-- C.-y. Chang, Y.-T. Chen and Y.-p. Chen, “Reinvigorating Structured Knowledge and Ontologies for Trustworthy and Beneficial AI and Robotics,” in Proceedings of the 15th International Conference on Formal Ontology in Information Systems (FOIS), 2025, Accepted for publication.
+- C.-y. Chang, Y.-T. Chen and Y.-p. Chen, “Reinvigorating Structured Knowledge and Ontologies for Trustworthy and Beneficial AI and Robotics,” in Proceedings of the 15th International Conference on Formal Ontology in Information Systems (FOIS), 2025, pp. 125-136.
 
-- C.-y. Chang and Y.-p. Chen, “From Data Thirst to Aesthetic Hunger: The Pivotal Role of Artistic Exploration in Machine/AI Creativity,” in Proceedings of IEEE International Joint Conference on Neural Networks (IJCNN), 2025, Accepted for publication.
+- C.-y. Chang and Y.-p. Chen, “From Data Thirst to Aesthetic Hunger: The Pivotal Role of Artistic Exploration in Machine/AI Creativity,” in Proceedings of IEEE International Joint Conference on Neural Networks (IJCNN), 2025, pp. 1-8.
 
 - C.-y. Chang and Y.-p. Chen, “Revisiting the Formation of Harmonic Progressions from the Perspective of Voice-Leading with Evolutionary Computation,” in Proceedings of IEEE Congress on Evolutionary Computation (CEC), 2024, pp. 1–8.
 
