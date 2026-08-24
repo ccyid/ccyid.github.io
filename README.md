@@ -1,35 +1,35 @@
 # 張俊彥
 
-Postdoctoral Researcher in Computer Science, [Institute of Computer Science and Engineering](https://www.cs.nycu.edu.tw/intro/organization/computer-science), NYCU
+Postdoctoral Researcher, Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan.
 
 ## Research Interests
 
-Evolutionary Computation and Artificial Intelligence; Formal Ontology and Knowledge Representation; Robotics; Music Theory.
+Formal Ontology and Knowledge Representation; Artificial Intelligence and Evolutionary Computation; Robotics and Physical AI; Music Theory and Computational Creativity.
 
 ## Academic Publications
 
 - C.-y. Chang, Y.-T. Chen and Y.-p. Chen, “Reinvigorating Structured Knowledge and Ontologies for Trustworthy and Beneficial AI and Robotics,” in Proceedings of the 15th International Conference on Formal Ontology in Information Systems (FOIS), 2025, pp. 125-136.
 
-- C.-y. Chang and Y.-p. Chen, “From Data Thirst to Aesthetic Hunger: The Pivotal Role of Artistic Exploration in Machine/AI Creativity,” in Proceedings of IEEE International Joint Conference on Neural Networks (IJCNN), 2025, pp. 1-8.
+- C.-y. Chang and Y.-p. Chen, “From Data Thirst to Aesthetic Hunger: The Pivotal Role of Artistic Exploration in Machine/AI Creativity,” in Proceedings of the IEEE International Joint Conference on Neural Networks (IJCNN), 2025, pp. 1-8.
 
-- C.-y. Chang and Y.-p. Chen, “Revisiting the Formation of Harmonic Progressions from the Perspective of Voice-Leading with Evolutionary Computation,” in Proceedings of IEEE Congress on Evolutionary Computation (CEC), 2024, pp. 1–8.
+- C.-y. Chang and Y.-p. Chen, “Revisiting the Formation of Harmonic Progressions from the Perspective of Voice-Leading with Evolutionary Computation,” in Proceedings of the IEEE Congress on Evolutionary Computation (CEC), 2024, pp. 1–8.
 
-- C.-y. Chang and Y.-p. Chen, “Investigating Style Forming and Twisting by Adapting AntsOMG for Composing Second Species Counterpoint,” in Proceedings of IEEE Congress on Evolutionary Computation (CEC), 2023, pp. 1–8.
+- C.-y. Chang and Y.-p. Chen, “Investigating Style Forming and Twisting by Adapting AntsOMG for Composing Second Species Counterpoint,” in Proceedings of the IEEE Congress on Evolutionary Computation (CEC), 2023, pp. 1–8.
 
 - C.-y. Chang and Y.-p. Chen, “In the Name of Creativity: En Route to Inspiring Machines,” in Proceedings of the 12th International Conference on Computational Creativity (ICCC), 2021, pp. 400–404.
 
-- C.-y. Chang and Y.-p. Chen, “Contrapuntal Composition and Autonomous Style Development of Organum Motets by using AntsOMG,” in Proceedings of IEEE Congress on Evolutionary Computation (CEC), 2021, pp. 2023–2030.
+- C.-y. Chang and Y.-p. Chen, “Contrapuntal Composition and Autonomous Style Development of Organum Motets by using AntsOMG,” in Proceedings of the IEEE Congress on Evolutionary Computation (CEC), 2021, pp. 2023–2030.
 
-- C.-y. Chang and Y.-p. Chen, “AntsOMG: A Framework Aiming to Automate Creativity and Intelligent Behavior with a Showcase on Cantus Firmus Composition and Style Development,” Electronics 2020 9(8): 1212. 
+- C.-y. Chang and Y.-p. Chen, “AntsOMG: A Framework Aiming to Automate Creativity and Intelligent Behavior with a Showcase on Cantus Firmus Composition and Style Development,” Electronics, vol. 9, no. 8, 1212, 2020.
 
-- C.-y. Chang and Y.-p. Chen, “Fusing creative operations into evolutionary computation for composition: from a composer’s perspective,” in Proceedings of IEEE Congress on Evolutionary Computation (CEC), 2019, pp. 2113–2120.
+- C.-y. Chang and Y.-p. Chen, “Fusing creative operations into evolutionary computation for composition: from a composer’s perspective,” in Proceedings of the IEEE Congress on Evolutionary Computation (CEC), 2019, pp. 2113–2120.
 
 ## Selected Music Works
 
 ### Orchestral
 - “Jesu dulcis memoria” for Soprano Solo and String Orchestra (2011)
 - “Homage to Haydn” Concertino for String Quartet and Orchestra (2003)
-- “Formosa Rhapsody 2022: The Treasure Island is Filled with Prophets” Tone Poem for Orchestra and Mixed Choir (2002)
+- “Formosa Rhapsody 2002: The Treasure Island is Filled with Prophets” Tone Poem for Orchestra and Mixed Choir (2002)
 
 ### Chamber Music
 - “In forme complexe” for Violin, Cello and Piano (2012)
@@ -40,9 +40,9 @@ Evolutionary Computation and Artificial Intelligence; Formal Ontology and Knowle
 
 ### Solo Instrumental Works
 - “Six Miniatures” Suite for Unaccompanied Cello (2015)
-- Three Movement for Unaccompanied Cello (after S. Prokofiev) (2013)
+- Three Movements for Unaccompanied Cello (after S. Prokofiev) (2013)
 - “Earthly Elegy” for Cello and Piano (2010)
-- “Heavenly Tunes” for Piano(2010)
+- “Heavenly Tunes” for Piano (2010)
 - “Symposium” for Violin and Piano (2010)
 - “Auschwitz” for Violin and Piano (2004)
 - “De Rêve” for Violin and Piano (2003)
