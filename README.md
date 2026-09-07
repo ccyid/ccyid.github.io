@@ -1,6 +1,9 @@
 # 張俊彥
 
-Postdoctoral Researcher, Department of Computer Science, National Yang Ming Chiao Tung University, Taiwan.
+**Postdoctoral Researcher in Computer Science**  
+National Yang Ming Chiao Tung University
+
+**Contemporary Classical Composer**
 
 ## Research Interests
 
