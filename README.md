@@ -1,16 +1,27 @@
-# 張俊彥
+# 張俊彥 (Chun-yien Chang)
 
-**Postdoctoral Researcher in Computer Science**  
+**Postdoctoral Researcher in Computer Science | Physical AI / Ontologist**  
 Center for Intelligent Team Robotics & Human-Robot Collaboration (CITR)  
-National Yang Ming Chiao Tung University
+National Yang Ming Chiao Tung University (NYCU)  
+PhD in Computer Science, NYCU (2026)
 
-**Contemporary Classical Composer**
+**Contemporary Classical Composer and Choral Conductor**
+
+## Research Profile
+
+My research investigates formal ontology and the semantic foundations of intelligent systems, bringing together philosophical inquiry, knowledge representation and reasoning, and computer science. My background in music, aesthetics, and the humanities informs this interdisciplinary approach.
+
+At CITR, I serve as one of the principal investigators of a research project, focusing on the ontological foundations of Physical AI for team-centric robotics and human–robot collaboration. My broader research spans large language models, trustworthy AI, clinical knowledge integration, industrial and chemical process safety, child and youth protection, and digital humanities. My long-term research agenda is to develop the scientific foundations of national semantic infrastructure.
 
 ## Research Interests
 
-Formal Ontology and Knowledge Representation; Artificial Intelligence and Evolutionary Computation; Robotics and Physical AI; Music Theory and Computational Creativity.
+- Formal ontology, knowledge representation and reasoning, and knowledge engineering
+- Semantic foundations of AI and large language models
+- Semantic interoperability and national semantic infrastructure
+- Trustworthy AI, Physical AI, and team-centric robotics
+- Evolutionary computation, computational creativity, music theory, and digital humanities
 
-## Academic Publications
+## Peer-Reviewed Publications
 
 - C.-y. Chang, Y.-T. Chen and Y.-p. Chen, “Reinvigorating Structured Knowledge and Ontologies for Trustworthy and Beneficial AI and Robotics,” in Proceedings of the 15th International Conference on Formal Ontology in Information Systems (FOIS), 2025, pp. 125-136.
 
@@ -27,6 +38,12 @@ Formal Ontology and Knowledge Representation; Artificial Intelligence and Evolut
 - C.-y. Chang and Y.-p. Chen, “AntsOMG: A Framework Aiming to Automate Creativity and Intelligent Behavior with a Showcase on Cantus Firmus Composition and Style Development,” Electronics, vol. 9, no. 8, 1212, 2020.
 
 - C.-y. Chang and Y.-p. Chen, “Fusing creative operations into evolutionary computation for composition: from a composer’s perspective,” in Proceedings of the IEEE Congress on Evolutionary Computation (CEC), 2019, pp. 2113–2120.
+
+## Selected Other Scholarly Publications and Conference Contributions
+
+- C.-y. Chang and C.-Y. Lin, “From Retrieval to Exploration: How Ontology Expands the Research Boundaries of Jiqu in Southern Qu,” Digital Archives and Digital Humanities International Conference (DADH), 2026.
+- C.-y. Chang, Y.-p. Chen and W.-J. Wang, “Safety-by-Design in Chemical Processes: An Ontological Framework for Verifying Critical Sensor Configurations,” PSEASIA, 2026.
+- C.-y. Chang and M.-J. Hwang, “Charting New Directions of Librarianship for the AI Era: Leveraging Established Expertise to Participate in the Transformation of Academic Libraries,” National Central Library Bulletin, no. 1, 2025.
 
 ## Selected Music Works
 
@@ -74,4 +91,3 @@ Formal Ontology and Knowledge Representation; Artificial Intelligence and Evolut
 - “Jesu dulcis memoria” for Soprano Solo and String Orchestra (2011)
 - “Homage to Haydn” Concertino for String Quartet and Orchestra (2003)
 - “Formosa Rhapsody 2002: The Treasure Island is Filled with Prophets” Tone Poem for Orchestra and Mixed Choir (2002)
-
